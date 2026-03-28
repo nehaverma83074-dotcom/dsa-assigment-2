@@ -1,0 +1,46 @@
+Assignment 02  
+Name of school: School of Engineering & Technology 
+Program:B.Sc (H) CS  
+Course Title:Basics of Data Structures  
+Course Code: ETCCBD201  
+Unit Title: Linear Data Structures  
+Student Name: Neha 
+Roll No.: 2501840007
+Task 1: Dynamic Array (Amortized Analysis)A dynamic array is a 
+data structure that automatically resizes when it becomes full. 
+• During normal cases, the append() operation takes O(1) time  
+• When the array is full, resizing occurs → O(n) time (copying elements)  
+• Resizing does not happen frequently  
+Therefore, the amortized time complexity of append() is O(1) 
+Task 2: Linked List 
+Singly Linked List 
+• Insert at beginning → O(1)  
+• Insert at end → O(n)  
+• Delete by value → O(n)  
+• Traversal → O(n) Advantage: No shifting of elements is required (unlike arrays) 
+Doubly Linked List 
+• Each node has prev and next pointers  
+• Insert after a node → O(n)  
+• Delete at a position → O(n)  
+Advantage: Supports both forward and backward traversal 
+Task 3: Stack and Queue Complexity 
+Stack (LIFO) 
+• Push → O(1)  
+• Pop → O(1)  
+• Peek → O(1)  
+Queue (FIFO) 
+• Enqueue → O(1)  
+• Dequeue → O(1)  
+• Front → O(1) Reason: Use of head and tail pointers ensures efficient operations 
+Task 4: Balanced Parentheses Checker 
+The stack is used to check whether an expression has balanced parentheses. 
+Logic: 
+• Push all opening brackets onto the stack  
+• For every closing bracket, check if it matches the top element  
+• If mismatch occurs → Not balanced  
+If the stack is empty at the end → Balanced 
+Otherwise → Not Balanced 
+CONCLUSION: 
+This assignment helped in understanding the implementation of linear data structures like 
+arrays, linked lists, stack, and queue. It also demonstrated how these structures can be applied 
+to solve real-world problems like parentheses checking. 

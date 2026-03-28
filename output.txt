@@ -1,0 +1,44 @@
+--- Dynamic Array ---
+[0]
+[0, 1]
+Resizing from 2 to 4
+[0, 1, 2]
+[0, 1, 2, 3]
+Resizing from 4 to 8
+[0, 1, 2, 3, 4]
+[0, 1, 2, 3, 4, 5]
+[0, 1, 2, 3, 4, 5, 6]
+[0, 1, 2, 3, 4, 5, 6, 7]
+Resizing from 8 to 16
+[0, 1, 2, 3, 4, 5, 6, 7, 8]
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+Popped: 9
+[0, 1, 2, 3, 4, 5, 6, 7, 8]
+Popped: 8
+[0, 1, 2, 3, 4, 5, 6, 7]
+Popped: 7
+[0, 1, 2, 3, 4, 5, 6]
+
+--- Singly Linked List ---
+[1, 2, 3]
+[1, 2, 3, 4, 5, 6]
+[1, 2, 4, 5, 6]
+
+--- Doubly Linked List ---
+[1, 2, 3, 4, 5]
+[1, 2, 3, 99, 4, 5]
+[1, 3, 99, 4, 5]
+
+--- Stack ---
+Peek: 20
+Pop: 20
+
+--- Queue ---
+Front: 1
+Dequeue: 1
+
+--- Parentheses Checker ---
+([]) -> True
+([)] -> False
+((( -> False
+ -> True
